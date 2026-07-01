@@ -1,8 +1,12 @@
 import './App.css';
-import HttpRequest from './HttpRequest';
+import CustomHooks from './CustomHooks';
 
 function App() {
-  return <HttpRequest />;
+  return (
+    <main className="app-shell">
+      <CustomHooks />
+    </main>
+  );
 }
 
 export default App;
